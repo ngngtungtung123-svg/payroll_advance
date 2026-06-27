@@ -368,3 +368,34 @@ Before final submission, confirm:
 - proof of wallet interactions is collected if required
 - user feedback summary is prepared if required
 - GitHub contributors are correct
+
+## Contract Integration Evidence
+
+Frontend contract integration files:
+- frontend/src/contract.ts
+- frontend/src/services/contract.ts
+- frontend/src/contractConfig.ts
+
+Frontend Stellar SDK packages:
+- @stellar/stellar-sdk
+- @stellar/stellar-sdk/rpc
+
+Mapped Soroban contract methods:
+- initialize
+- register_employee
+- update_earned_wages
+- request_advance
+- approve_advance
+- reject_advance
+- cancel_request
+- disburse_advance
+- recover_from_payroll
+- get_employee
+- get_advance_request
+- get_audit_record
+- get_audit_count
+- get_stats
+- get_config
+
+Detailed mapping document:
+- docs/CONTRACT_INTEGRATION.md
